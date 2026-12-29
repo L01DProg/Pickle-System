@@ -19,6 +19,9 @@ import AdminPayments from "./pages/AdminPayments";
 import AdminReports from "./pages/AdminReports";
 import AdminCancellations from "./pages/AdminCancellations";
 import AdminBookingReports from "./pages/AdminBookingReports";
+import AdminNotifications from "./pages/AdminNotifications";
+import AdminSettings from "./pages/AdminSettings";
+import AdminStaff from "./pages/AdminStaff";
 
 function App() {
   return (
@@ -44,6 +47,9 @@ function App() {
         <Route path="/admin/payments" element={<AdminPayments />} />
         <Route path="/admin/income-reports" element={<AdminReports />} />
         <Route path="/admin/cancellations" element={<AdminCancellations />} />
+        <Route path="/admin/notifications" element={<AdminNotifications />} />
+        <Route path="/admin/settings" element={<AdminSettings />} />
+        <Route path="/admin/staff" element={<AdminStaff />} />
         <Route
           path="/admin/booking-reports"
           element={<AdminBookingReports />}
